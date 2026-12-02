@@ -1,0 +1,335 @@
+%PDF-1.4
+%“Œ‹ž ReportLab Generated PDF document (opensource)
+1 0 obj
+<<
+/F1 2 0 R /F2 3 0 R /F3 4 0 R
+>>
+endobj
+2 0 obj
+<<
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+>>
+endobj
+3 0 obj
+<<
+/BaseFont /Times-Roman /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+>>
+endobj
+4 0 obj
+<<
+/BaseFont /Times-Bold /Encoding /WinAnsiEncoding /Name /F3 /Subtype /Type1 /Type /Font
+>>
+endobj
+5 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://learn.microsoft.com/en-us/azure/app-service/overview)
+>> /Border [ 0 0 0 ] /Rect [ 391.742 512.8 404.568 526 ] /Subtype /Link /Type /Annot
+>>
+endobj
+6 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://learn.microsoft.com/en-us/azure/reliability/reliability-app-service)
+>> /Border [ 0 0 0 ] /Rect [ 255.793 447.8 274.119 461 ] /Subtype /Link /Type /Annot
+>>
+endobj
+7 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://learn.microsoft.com/en-us/azure/azure-sql/database/sql-database-paas-overview?view=azuresql)
+>> /Border [ 0 0 0 ] /Rect [ 386.539 360.8 399.365 374 ] /Subtype /Link /Type /Annot
+>>
+endobj
+8 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://learn.microsoft.com/en-us/azure/app-service/configure-authentication-provider-aad)
+>> /Border [ 0 0 0 ] /Rect [ 355.101 140.8 367.927 154 ] /Subtype /Link /Type /Annot
+>>
+endobj
+9 0 obj
+<<
+/Annots [ 5 0 R 6 0 R 7 0 R 8 0 R ] /Contents 38 0 R /MediaBox [ 0 0 612 792 ] /Parent 37 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
+endobj
+10 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://learn.microsoft.com/en-us/azure/app-service/configure-authentication-provider-aad)
+>> /Border [ 0 0 0 ] /Rect [ 409.188 646.8 422.014 660 ] /Subtype /Link /Type /Annot
+>>
+endobj
+11 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://learn.microsoft.com/en-us/azure/azure-sql/database/security-overview?view=azuresql)
+>> /Border [ 0 0 0 ] /Rect [ 244.507 567.8 257.333 581 ] /Subtype /Link /Type /Annot
+>>
+endobj
+12 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://learn.microsoft.com/en-us/azure/app-service/overview-managed-identity)
+>> /Border [ 0 0 0 ] /Rect [ 463.198 502.8 476.024 516 ] /Subtype /Link /Type /Annot
+>>
+endobj
+13 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://learn.microsoft.com/en-us/azure/app-service/app-service-key-vault-references)
+>> /Border [ 0 0 0 ] /Rect [ 478.774 502.8 491.6 516 ] /Subtype /Link /Type /Annot
+>>
+endobj
+14 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://learn.microsoft.com/en-us/azure/azure-monitor/app/opentelemetry-enable)
+>> /Border [ 0 0 0 ] /Rect [ 191.619 336.8 204.445 350 ] /Subtype /Link /Type /Annot
+>>
+endobj
+15 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://learn.microsoft.com/en-us/azure/app-service/monitor-instances-health-check)
+>> /Border [ 0 0 0 ] /Rect [ 274.119 271.8 286.945 285 ] /Subtype /Link /Type /Annot
+>>
+endobj
+16 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://learn.microsoft.com/en-us/azure/app-service/manage-automatic-scaling)
+>> /Border [ 0 0 0 ] /Rect [ 339.525 184.8 352.351 198 ] /Subtype /Link /Type /Annot
+>>
+endobj
+17 0 obj
+<<
+/Annots [ 10 0 R 11 0 R 12 0 R 13 0 R 14 0 R 15 0 R 16 0 R ] /Contents 39 0 R /MediaBox [ 0 0 612 792 ] /Parent 37 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
+endobj
+18 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://learn.microsoft.com/en-us/azure/app-service/monitor-instances-health-check)
+>> /Border [ 0 0 0 ] /Rect [ 245.101 660.8 257.927 674 ] /Subtype /Link /Type /Annot
+>>
+endobj
+19 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://learn.microsoft.com/en-us/azure/reliability/reliability-app-service)
+>> /Border [ 0 0 0 ] /Rect [ 425.644 530.8 443.97 544 ] /Subtype /Link /Type /Annot
+>>
+endobj
+20 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://learn.microsoft.com/en-us/azure/azure-sql/database/sql-database-paas-overview?view=azuresql)
+>> /Border [ 0 0 0 ] /Rect [ 446.72 530.8 459.546 544 ] /Subtype /Link /Type /Annot
+>>
+endobj
+21 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://learn.microsoft.com/en-us/azure/app-service/overview)
+>> /Border [ 0 0 0 ] /Rect [ 375.891 443.8 388.717 457 ] /Subtype /Link /Type /Annot
+>>
+endobj
+22 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://learn.microsoft.com/en-us/azure/azure-sql/database/sql-database-paas-overview?view=azuresql)
+>> /Border [ 0 0 0 ] /Rect [ 391.467 443.8 404.293 457 ] /Subtype /Link /Type /Annot
+>>
+endobj
+23 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://learn.microsoft.com/en-us/azure/app-service/manage-automatic-scaling)
+>> /Border [ 0 0 0 ] /Rect [ 407.043 443.8 419.869 457 ] /Subtype /Link /Type /Annot
+>>
+endobj
+24 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://learn.microsoft.com/en-us/azure/app-service/overview)
+>> /Border [ 0 0 0 ] /Rect [ 87 285.2 167.478 296 ] /Subtype /Link /Type /Annot
+>>
+endobj
+25 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://learn.microsoft.com/en-us/azure/azure-sql/database/sql-database-paas-overview?view=azuresql)
+>> /Border [ 0 0 0 ] /Rect [ 87 269.2 199.212 280 ] /Subtype /Link /Type /Annot
+>>
+endobj
+26 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://learn.microsoft.com/en-us/azure/app-service/configure-authentication-provider-aad)
+>> /Border [ 0 0 0 ] /Rect [ 87 253.2 257.217 264 ] /Subtype /Link /Type /Annot
+>>
+endobj
+27 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://learn.microsoft.com/en-us/azure/azure-sql/database/security-overview?view=azuresql)
+>> /Border [ 0 0 0 ] /Rect [ 87 237.2 194.721 248 ] /Subtype /Link /Type /Annot
+>>
+endobj
+28 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://learn.microsoft.com/en-us/azure/app-service/overview-managed-identity)
+>> /Border [ 0 0 0 ] /Rect [ 87 221.2 201.732 232 ] /Subtype /Link /Type /Annot
+>>
+endobj
+29 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://learn.microsoft.com/en-us/azure/app-service/app-service-key-vault-references)
+>> /Border [ 0 0 0 ] /Rect [ 87 205.2 210.453 216 ] /Subtype /Link /Type /Annot
+>>
+endobj
+30 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://learn.microsoft.com/en-us/azure/azure-monitor/app/opentelemetry-enable)
+>> /Border [ 0 0 0 ] /Rect [ 87 189.2 219.003 200 ] /Subtype /Link /Type /Annot
+>>
+endobj
+31 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://learn.microsoft.com/en-us/azure/app-service/manage-automatic-scaling)
+>> /Border [ 0 0 0 ] /Rect [ 87 173.2 188.241 184 ] /Subtype /Link /Type /Annot
+>>
+endobj
+32 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://learn.microsoft.com/en-us/azure/app-service/monitor-instances-health-check)
+>> /Border [ 0 0 0 ] /Rect [ 87 157.2 182.724 168 ] /Subtype /Link /Type /Annot
+>>
+endobj
+33 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://learn.microsoft.com/en-us/azure/reliability/reliability-app-service)
+>> /Border [ 0 0 0 ] /Rect [ 91.5 141.2 173.49 152 ] /Subtype /Link /Type /Annot
+>>
+endobj
+34 0 obj
+<<
+/Annots [ 18 0 R 19 0 R 20 0 R 21 0 R 22 0 R 23 0 R 24 0 R 25 0 R 26 0 R 27 0 R 
+  28 0 R 29 0 R 30 0 R 31 0 R 32 0 R 33 0 R ] /Contents 40 0 R /MediaBox [ 0 0 612 792 ] /Parent 37 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
+endobj
+35 0 obj
+<<
+/PageMode /UseNone /Pages 37 0 R /Type /Catalog
+>>
+endobj
+36 0 obj
+<<
+/Author (Ashley Petgrave) /CreationDate (D:20261201193605-05'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261201193605-05'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (\(unspecified\)) /Title (Howard University Event Registration - Cloud Architecture) /Trapped /False
+>>
+endobj
+37 0 obj
+<<
+/Count 3 /Kids [ 9 0 R 17 0 R 34 0 R ] /Type /Pages
+>>
+endobj
+38 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2405
+>>
+stream
+Gat%$gNM>[&q0LUbbIt#`UG):Eq8;RdO$JM9ks@cXRcFSOG'&J=FdcYXF>Qk!$k"eZ/YULB`qg]HhIjf;2F\^rQRs/+#iiWI7-q+RiOrh?r!1eoPSa3j>!d-3"/iY3(Vg@4arh_mteQmQSBd8D+_BgF8+f!-&[FgoP<82>u=:Fe!i\53=1li<$S`H23M^LCMcN1+56WYRia[)q?,1l%FY7"BXHpJX$Pp+QI,at5o)N7e>A<?hYl_f6BUjhNnL>rTCl'KS:7ZkK/?Ud-[PM0X+l(eHY"-@f]\I70DM+e?/X<`S`krsX=SD>F=JM9g"V4j4<FUBkLL[]H(rWjfc0H(3FZ86SL'dCIio\Q4Ts?Y;VFSYb!^(c>tIH_Xit=dKe0g/3/eXi?&=_;nXHF?JA$!lh=]p'm+M/=g<?LtZm5niX1!_'/T3FXAM3:8T1VL2TZoccD7??V)O]&EnK:BPFeLQ,FMb:l#lV02Au.&d3DlqPTdk;&*`OJ+@]:lE.3-bUN,J@pqM9MWPQl5&8%BpG+Y5^;aW%6?bD6d/S;TjQKnW@bG`UX@Zo)mmPCEZbElqY(cIUHA[ma%r8\<QMn#4M0CZn:F"Q!1j+][*IjM`fH)`%!1<Z/R,iD"s'%GG%u&1_#iQh$?C<\M@7imP/Pl%oK<D"Ifl1sV59[Z.<\PT;TTG>TAOi@2(]obcBP'4cUV,1B^e^So@iX*5$/IcVD`AL:N^)G?p*`4f#oB@IB"<4JSWP+H4)ARYo`ZE>*_fU!'TQ?Gg1+Bs_tT_;X<@oOIKF3ndQAV517C8<8Wd3S9\<Q^TRK/-/JVPEHTTN!FUK?fb:\u*(LJ[V[rD;`lQ#\/!!%e^I&3j?,J5ArHPa/]GNYYrgq<OI<NeC92N4;QU5+H>GhasYYsaD*,^^(pj(XeJKjNR:/qk6c3lAq6>Ri-Qngl_4FjT`ap$5.%`Ud\<;[,tUUdCr8Z9Ba]r[4"pqAEK[%P`9V[_XXHa1==tROrYPP5'&_pDjYm2&C$0cW]gjr:.E,Ds8(mU0\$?"Q1+msG!4pKGQDuNB88gIC4147aLkZ6ci.#gt+:[(]$F#uY:0)s,m47cYWk#6P/37546j(I7jUD,;oMM&[`qdpm^I$P45@aqRl,p]bL5Ng@,7a;@Tg$Y1m1PuU,>+X4la7eGeR0`kKIYo5j&I'FL7TS:`8q@K:4],D?!/=M$,56ld]g;?>Yh(J;WK2N\>l4i74A^"k;\M%4bpuW]`f>dR[O7k2un8Z*c^n_ZmCY"=[^NO+H#.qYE'LHjfA@Jb9pp'o21PufHU9qJ6:[&KiP\MYVI(;X@n@)"1Qs9W]a@QfrfNCA8A=e7[X--d\f]gNd!-P[U[,oOs)VunkRZ0%aeB(T^UJO\W]K<0GpeParNiCFCm=(_3_*Kl:%oSNm.5u20:r`6&T4h+AOXgK>PuC(hBc31-%/J(nRmu,m*q>j8H+$mb?GVPIR5PX$\V.'HTCPGFieuI0oc0Mr9Lpd3\;Xf(O4$d9I8+<QR@%\1,:?n%$+";k?toF9odK"8aT!1-\8C3kKSt4X2*U5/p&6DpFVmOB@58:$[GL],tQrJd9Xs<rnC>m_B,9[ZYW\b`t:n\ZuB4!@*TWB:=tl4MPMMnV2:j2`s<^bV`Wa[[\(nHFrc9J;Mo/4p%*>;k\(KF9c"3d50FpZX(nZ^98Y%Y1rH>"nSo*F5Zqk4]NA'=f&k/]qSn""*6Rb>N!%OH#*7RniU"4bX)dKYugc?!sj:UGXeb4Cuj``F"6o9RN<T.N:R0^h%:JN/rjRaqSMR=R+d^RI^_G.J`<g!9%s$t*BM74qI5ETF0@6!GF,T-Hl^4O/EY-;$f\0q[Th[&75I&WMVSdVoA&.TFS<Z/(%856_&n*cDR3_Hi\Xc8bZD>rW4V2F;tg,$d"Zbi$[*a%(2:8BR`D&4hS34+$l3:Gd1^/fn=h@/)Sl4<Qu\cehdI!-o\o1F<P1R"40*UJR&QcGB(J!,euUif/t&!+Jh["l=ec"9Y\/[upNkN5kr^IWJf.'09V4*m=^Ep:Ne6Klfc,7p?s*J%oN$s-m;,W6,fruC52u<tX!!DNq&4(_"?Ib7(@cF:7eGG2pk4Yj;G2dF]I<!hahgde:*eeDM>qP#03I_qP(I8$.h`6kR_na?l'a\>;<Z?bkAV'[!\EEq+A<PWaNmWVj_<sLCKL@nV=WlJNscU+dqdi25hX\tfsmd8.kU0HIL]i&o'k=.qbM2Qcsr.l2u<+f7%nWBmobEZnJ<uNk-!-5qAZEGVE5?LD@h7UDnlhKCU^umF2OEGWnV.8g%oL-oE*pr1%<N$3j:;!:KoZ'0k9b)Es]K>S*=+5T8OD0$02b:d_,:>NB.S&9EkHc!ggQ_06D:u#]?B2+hn30#lftE-.>?SGhSgkIfPc`[[I~>endstream
+endobj
+39 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2436
+>>
+stream
+GatU3bE<f%']%q&mW+t:j7[78`@;9&$%sKGL(2*gmZu\OW22s]gMr+3k?Oun1J*uXN2st$DFsSFm^Yh*c1/p8s1BQPDG/m"a=(9>G#-e+[\E/)HG4e?T.fDBHp"%W[#\kCpdYk0h19c\mGZY)>-;RDdFIWrgK1c;/87_ke3R5)$i6?1[;?6`/h^4dH"`_Dg=b2+Ttd>hHeNr)]$MJ-?ERr,m``X`c!O7mRl<%55YQD\O3d7k1oDYgroV1_Z=Su0__GH!B(W1-[E:p[:RH_@&HmBI2bo(uaOj^EmMXf]2Tal?46re\.#XMS*+g(Xl[5G-=*1a-/h"2@Y7;P"-ma_4'79')Zc8r=F<4a^n_2Zk/EjVN:/I$AQk6rJI,(7KiWhKEV=33R$C74S_5TPY4A'G4SP3Yb8i36K:4:&]+2iVhADfsV@,5oXEb,_+9i5,KIECeA3]NC0%WJ2)ZF?ZT+2"G`ZW17N'NuZNI(]*CN@Nt@'F!/Q"kWOb-3Wo-Fp`f21SmJ48ij%"!Up&'&AX75-,W.5aq#7J<iQ]g+(M)tr$Z8r>(fXtIC#tR8A;U/aq6n1b;skbM6:gsg3f\!eJ9GkPIEn;EK4gB1Pa:<Ud<";-\ZD3@.uW,ljT&XW`mT';pJ5G:"gX"P!<GP25>E[Cjr]mY0fduVlMA\U"L>kf:*&15F-e*6Jm*1r<;D3\_XuFf@CSfiVoUCZR=f:=TAS(5)He4-?nXAUB==%Q6@LP_+*jWSH&ZESUf$V!4ktX]=5!>Q1;8$S;5a"mD1Nnko:5X=XT-d]Y+B$UDl:Wh_hg6;:d^[nm[@]eBJKRktUhT\Z"?qX^RAg`4ja:0$lRc)J.#`(_3CKc(SYtTQ_tKNlm&Fkc'^'ADQ'lEYINM7>/nKqp'"0?)8a`]-Leo/6J[nYn\fjLm5i5r>pMOM'rE`OXp4ZRq&(QN<Aaf]\qae,tJ`81(&HcqXO#^>$V?]I.8(.Xk&iT1eq*Z3i3l;BuC$dm0S?C-Ip'oF_r/:.[:1uA/g;*'DsDM83$tcI0Mr=nJn5'K4j>*Kp=pq]Mda#kVA0QCk8CnWrF?joXedYil^?"W88OPNi\3Jaa8aUSD6cQ3;RC*V%0%n[?Q7CIo,*8ZNDKB8oqDhr`"+-=sjR?P.>*MN;u7o_(hh%2Cm#1hf=2h-##'@kpsA:SNJBI@a<uKRKB7kGRP)5#mWg0+0fI"&Nd&Toqf3g5W$8(_<L6m4nR]hUK(\:iB95]>9VW\Bm_,!IA:pLCCk[79>Ce0#33,oVAn@H3u'_7NjMTm!Ac>r7d^gd8mO5ga2(jaN=N"NdWXcK!]"aDo0+neN4qr<`34Ihj)-t7"c^WEf5]4Q6lJm)c%X#&JjYe;*qf5cUiok5%g3/i'`bbea]aU-:'OW!DbN#5mD7#(]Jkd7%Xf7ndP0(5oWsJKbe?>4X_78=1G4n*P0O*rWH]8*rfXDFo)D6/%nt?2in1:7Si3i<jTcjo*-*3T:`>B%=Yk^>-@/Lef-,DF\:=TBGOS-/pA'/K]K29/'N0#OClLbKcfiq@-[!T/+C"c:ms&[>"B#HsA\RHcKK?o:*A@_u',kWI2_P2XJmec,j4tW:/EN/E+Xd4SYg*hTkk<8>9YQ_<$q8g-XV@XrN*n[.T0kh-cq_nOeF>]h)QsQJ:"mF%-Xc>S,f*)%G%9m*abYm0PZc*cb4@H$q:FA8N9lR:h$%16Hp!.aXtT@ki]?t"R=u43Q(s:WIAh)3E#;A%%#U:(:>6p!l_@YNW(7f'Mfo)]7UbKOF?[l'+Sc/jQ#'lPkBDQ5@KBVhd(Ad!#q]FY:<!?38Na@Y'7*SV,^/NM@o<<i.&dB2V9\S#D6iiRI'ZpF#?WuOiaQ_EI9L.iU<7J>TN@@;(lM;S8ZK&R?u^X7:adl7PV%2mjTR%_anOdNK/>W/eW)6>]d5mjq_X8,(dg+!`58(c!936S5]lb*s$Bs0*[Q1]@U2eq=U_tB3?-Yrl3flOl_rK=&[6NMnIgrlc6YqVJa>g6gM1Gu>MP311gCh1$\A#R#@GQJ)oXtiATM)d3<)+-Wht[*Xcjcu!`D:fqZqsLI,Hl=-bptU?-EK0F$/!aiO3CP=n'Cc+`V/]agD''0DDnS^;%iI8piau4gB3V_UqW!DWNM@]k"L/gF=RWbQt7c+lgZ1=iF%)3+XX,"()rs^jP>^R)hpY3<;d(.I'dCF)qq*fmJ2SAncL<U3HA>g+j2Z$KaOigQ?GD(3Gdcd)otaC(rjk3lfBP\.1_*&,515TIh$Z_lZG))i$'M9B.;,g\Z1C)?#9eJ0TTgUk>D7*;%ef\_>b5Zk%nA$gEt$?hZrK04Wleo`8"g@6Cr]Wtk5FXMgX"oPdmoLbR@fHkf!/::9g_6kng!Cu""!>gssQn3MM\GRm$\h'bua>D(HA58f$VD.?U2)8nTUJsMe]G7UM_4o#?)p`Hs~>endstream
+endobj
+40 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2062
+>>
+stream
+Gat=,gQ(#X&q0LUeDhh$0V[ueT,]4J]US77Z$$r9+:kSd9Bqo2VY_Q?KDkR.eJ'Hm0d%`g!09Bg=.MBplCuC7N1W620.Wdc2tYq<SFQu'G*L=Y)/Xi"+#gCOo*MPJj)MN=4O0hg++<t>mJ05#0ts1)FAA<_*o;?jqjs[C.6Z*Dl_(AR$2oqAQ8TL(S36#.A;EuXm;-XQ.)2J#?aTY&!hhJ2T?acgCNJ2koBB9<Es9#d`.Vd`o^"T80hqK;GOMDn:K(4#Np0u?d6"$p`irGJER`R%0EjH_m8:E8ce373H00(N(cMqsq3`OrH")psb]@sZ@\SYP4#e?[f;4cWEMAF'_FR*W+Ap)`c9FbZK-sMW-&OLXcUu3Mc(=]T+DG=gUuN?k7u%1HYme2r'ciMe_kD_]d+\1BWh7^DOp<9tOtpL9gqB\&qOlV@"2ZKiG,dn$N&-o\`?%Wa.rmQ,l26?C:l`CY!Lqd,4U<X<:n6Di7(b^@180dG+*B#?:5=f-jd#F:l2;ce;7IJph?S7RSP0gAlb0"/.c36C2R$pGm8[ZP`MB`YSPtDn'2D$]Ho>;*VK9h$ZC^1RMR#6k/JfiVJ#rYib40jB*thS;lt`&ZZp242<M`&Z*$msDH1k<[Kk<s@bnKF2_f%c''8VkJ"6G71:ko[Do6oWb$Mp5O$4[l/oGP=s*=^E;c<"u%GgR(OEFm=V[R,GeBO_@g$V3Z>W#BmpQ.?1T;CBOUal[fPUrMPQamV@Z@]IqM2Oe(<c*-TX+-MQGP>64nWnIYgjI&33o;.1\_k[^@ce9cFp@r#IM^H\?>Yob0bjJS'5$!%9cqo]UQir%<%bb:XFZ#()imL92"?mO)+[US].$%0W@%+!#;p,-J7Qj*%d1jHNB6D/_1Sm-OOjVVo-bI=+eKXim_`;ug?@>:>Hlb]WP@11cO)-L-!5*h)3+FB:TQ#/e9;jZ]W7\.M:-MNW$[>NSB4EjEl]0b9-20H!@k7d^#XflL8p/n&(I5rnW/W?<!TGu7)nFmjV)Ekt6[Ol*(i'XWlIrhrq<ROG^;=biQ@;6V(g&E,\e`MfW:>CiXr;mF'&55jZmgd[hbs"?\1.5h,&atJ)/^,J_)CiSlrdolM`'HiT#oQ@UP.8G8oi#%Cc;5!V/B+^WU$d6kXL0S[NC&a0%%CZ=W1,j;aYW\q&_o36XooWXm-bOW@jel@='lC,b,6B),B+G.VgltEgS<%pji:N$L8`14$(Ht"_Lq2%!o_q;@Y)?52t/WW`EAXd^M,@1tm&fST<p--PT7"&nh7.U+rX4]J+MW6V:q#`4,iCZsM2^_aq=R<)SrsT[[Y6\A9cC85*[RYd`0HZpdZnD50=nddc9?>m-j<iGT@lf5'u\40(Y1:D^>\4jV_5NP3AP2P)I4M^=b2So^#1B=Qs@'0Z)b1shEBSsmVob9VF3b#f"L"+&aB.LPecH`eKJ1l%_o'gQW@=.rc/7&aGT(4pOHg?@b!eVTshLc1&HV:89i%2jSD\UG0Y9*1gojD/<6+@r!A\a*p\p(@69MZp[qHNknaDN$^UcKiUtWeB8O@N%*:8K-2iD]gV`qq>p+<t*=cHf?%rqQqgp<G?6/R/7q>:%n:Orb):\N6@1Z@:>f[KtEMlF3nF8nij9X;FKE&KMf>qTmnONi]>c[ZlD64]j=o<h3QH5C_"L?QEB.7e4T"s7^F,"cua\c9Dh4OB>*+)"=>?T(O]79qAF1aq=;K6m6a5o!\3T:SOlD>/PF0m5ZK%o3/.lA3kY]r:sC`^+R8b](jW?s?*i9KjMdN:d:2fscuk6uO2)+=(7./rqJXA%%/gA,K02q1o+qVJ,gCtSSHnKDiul+1'D:Mh%qmSq5obgUh)Haji97%4[n>EYBE$>L*/68_!R=]=58oatM9*pj[+XQjop?[d3*kC#E-<%+f^(;S_YH+,-McJ:k'-*h&dC.bi,9!rN%8ZTdJ/0%0CD5Mh)(Y=d\)O=`g![p=8DDF9O3EuO7+S9/NsUYG?Ym-QhS[OFXL8X%V4$)m9uIGpM5,(-_*QmNu>iCB(mf;+5_ppiVQA+0>@@R&\\$*76@,A~>endstream
+endobj
+xref
+0 41
+0000000000 65535 f 
+0000000061 00000 n 
+0000000112 00000 n 
+0000000219 00000 n 
+0000000328 00000 n 
+0000000436 00000 n 
+0000000638 00000 n 
+0000000855 00000 n 
+0000001096 00000 n 
+0000001327 00000 n 
+0000001558 00000 n 
+0000001790 00000 n 
+0000002023 00000 n 
+0000002243 00000 n 
+0000002468 00000 n 
+0000002689 00000 n 
+0000002914 00000 n 
+0000003133 00000 n 
+0000003390 00000 n 
+0000003615 00000 n 
+0000003832 00000 n 
+0000004073 00000 n 
+0000004276 00000 n 
+0000004518 00000 n 
+0000004737 00000 n 
+0000004935 00000 n 
+0000005172 00000 n 
+0000005399 00000 n 
+0000005627 00000 n 
+0000005842 00000 n 
+0000006064 00000 n 
+0000006280 00000 n 
+0000006494 00000 n 
+0000006714 00000 n 
+0000006928 00000 n 
+0000007251 00000 n 
+0000007321 00000 n 
+0000007648 00000 n 
+0000007722 00000 n 
+0000010219 00000 n 
+0000012747 00000 n 
+trailer
+<<
+/ID 
+[<cbdb667c768a6f21514ae113181ed5f6><cbdb667c768a6f21514ae113181ed5f6>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 36 0 R
+/Root 35 0 R
+/Size 41
+>>
+startxref
+14901
+%%EOF
