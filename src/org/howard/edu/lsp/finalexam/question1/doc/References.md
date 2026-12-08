@@ -2,7 +2,7 @@
 
 ## AI assistance
 
-To be completed by Ashley: add shareable links to all AI conversations used for this question, or complete transcripts if links are unavailable.
+[Claude conversation](https://claude.ai/share/29e0b4c3-2dc8-4dc1-8638-5a8910754e32)
 
 ## Assignment source
 
