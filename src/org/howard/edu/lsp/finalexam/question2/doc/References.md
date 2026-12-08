@@ -4,10 +4,6 @@
 
 [Claude conversation](https://claude.ai/share/29e0b4c3-2dc8-4dc1-8638-5a8910754e32)
 
-## Assignment source
-
-Howard University, CSCI 363: Large Scale Programming, Fall 2026 Final Exam, December 7, 2026, Question 2, supplied as `final exam.pdf`.
-
 ## Internet resources
 
 - JUnit 5.11.4 User Guide: https://docs.junit.org/5.11.4/user-guide/ — consulted for JUnit Jupiter testing and console execution.
